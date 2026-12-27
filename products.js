@@ -1,4 +1,13 @@
 const products = [
+        {
+    name: "Solar Emergency Light (3 Modes)",
+    price: "Rs 1,500 + delivery charges",
+    cat: "home",
+    emoji: "🔦",
+    image: "https://static.markaz.app/pakistan/products/578-116-296248-product-1.jpg",
+    store: "Markaz",
+    link: "https://www.markaz.app/shop/product/p/296248?afd=12924"
+  },
       {
     name: "Smart Watch Series 11 (Pack of 3)",
     price: "Rs 7,570 + delivery charges",
