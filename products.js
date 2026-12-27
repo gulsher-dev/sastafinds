@@ -4,7 +4,7 @@ const products = [
     price: "Rs 1,500 + delivery charges",
     cat: "home",
     emoji: "🔦",
-    image: "https://static.markaz.app/pakistan/products/578-116-296248-product-1.jpg",
+    image: "https://imagepaste.org/v/u5fs6vkb.webp",
     store: "Markaz",
     link: "https://www.markaz.app/shop/product/p/296248?afd=12924"
   },
