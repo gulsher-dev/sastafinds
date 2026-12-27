@@ -1,4 +1,13 @@
 const products = [
+      {
+    name: "Smart Watch Series 11 (Pack of 3)",
+    price: "Rs 7,570 + delivery charges",
+    cat: "tech",
+    emoji: "⌚",
+    image: "https://static.markaz.app/pakistan/products/3497-87-MZ3497201457FLCEAS-778786001-product-1.webp",
+    store: "Markaz",
+    link: "https://www.markaz.app/shop/product/p/778786?afd=12924"
+  },
     {
     name: "Solar Bluetooth Speaker with LED Torch",
     price: "Rs 4,020 + delivery charges",
