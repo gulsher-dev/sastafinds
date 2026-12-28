@@ -1,4 +1,13 @@
 const products = [
+          {
+    name: "LED Study Desk Lamp",
+    price: "Rs 4,664 (tax may be extra)",
+    cat: "home",
+    emoji: "💡",
+    image: "https://imagepaste.org/v/km3v8x2n.webp",
+    store: "AliExpress",
+    link: "https://s.click.aliexpress.com/e/_c3Zpmj0y"
+  },
         {
     name: "Solar Emergency Light (3 Modes)",
     price: "Rs 1,500 + delivery charges",
