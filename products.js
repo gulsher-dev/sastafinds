@@ -4,7 +4,7 @@ const products = [
     price: "Rs 4,664 (tax may be extra)",
     cat: "home",
     emoji: "💡",
-    image: "https://imagepaste.org/v/km3v8x2n.webp",
+    image: "https://ae-pic-a1.aliexpress-media.com/kf/S7abd34c0489946f38f43e739ce84ca1fC.png?has_lang=1&ver=2_220x220.png_.avif",
     store: "AliExpress",
     link: "https://s.click.aliexpress.com/e/_c3Zpmj0y"
   },
