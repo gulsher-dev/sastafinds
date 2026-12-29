@@ -1,5 +1,14 @@
 const products = [
           {
+    name:"Stylus Pen with Storage Box", 
+    price:"About $9.90 (may vary)", 
+    cat:"tech", 
+    emoji:"✏️", 
+    image:"https://img.kwcdn.com/product/fancy/ce9bfc65-3fe5-4713-bce4-bd7d3ce8c682.jpg?imageMogr2/format/avif/quality/70/thumbnail/800x9999%3E", 
+    store:"Temu", 
+    link:"https://temu.to/k/el3nife5fn8"
+  },
+          {
     name: "LED Study Desk Lamp",
     price: "Rs 4,664 (tax may be extra)",
     cat: "home",
