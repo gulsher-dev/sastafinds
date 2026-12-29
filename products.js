@@ -13,7 +13,7 @@ const products = [
     price: "Rs 4,664 (tax may be extra)",
     cat: "home",
     emoji: "💡",
-    image: "https://ae-pic-a1.aliexpress-media.com/kf/S7abd34c0489946f38f43e739ce84ca1fC.png?has_lang=1&ver=2_220x220.png_.avif",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQInW2KEl0yLvZX8tUSaWurf09I-fthsvQEE7ylmX2F9V9fR4Yafx-cjWkW&s=10",
     store: "AliExpress",
     link: "https://s.click.aliexpress.com/e/_c3Zpmj0y"
   },
