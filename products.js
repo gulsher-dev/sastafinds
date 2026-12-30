@@ -1,4 +1,13 @@
 const products = [
+{
+  name: "Magcubic HY300 Mini Projector",
+  price: "About $85 (may vary)",
+  cat: "tech",
+  emoji: "📽️",
+  image: "https://ae-pic-a1.aliexpress-media.com/kf/Sd2eb28fbb8aa45ebaa196fded1c050e9Y.jpeg_220x220q75.jpeg_.avif",
+  store: "AliExpress",
+  link: "https://s.click.aliexpress.com/e/_c3GfmSaU"
+},
           {
   name: "LOKMAT APPLLP MAX 4G Smart Watch",
   price: "About $271 new-user deal (may vary)",
