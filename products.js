@@ -1,5 +1,23 @@
 const products = [
           {
+  name: "LOKMAT APPLLP MAX 4G Smart Watch",
+  price: "About $271 new-user deal (may vary)",
+  cat: "tech",
+  emoji: "⌚",
+  image: "https://ae-pic-a1.aliexpress-media.com/kf/Sfbd109371b934b5ea29d0b197e6c0b8dD.jpg_220x220q75.jpg_.avif",
+  store: "AliExpress",
+  link: "https://s.click.aliexpress.com/e/_c3KvD652"
+},
+          {
+  name: "OLEVS Men's Quartz Watch (Gold/Black)",
+  price: "About $38 (may vary)",
+  cat: "fashion",
+  emoji: "⌚",
+  image: "https://ae-pic-a1.aliexpress-media.com/kf/Sb2098b1d219a4de495ff67e738568c1bY.jpg_220x220q75.jpg_.avif",
+  store: "AliExpress",
+  link: "https://s.click.aliexpress.com/e/_c3dH4F7K"
+},
+          {
     name:"Stylus Pen with Storage Box", 
     price:"About $9.90 (may vary)", 
     cat:"tech", 
